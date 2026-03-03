@@ -1,0 +1,4 @@
+.env
+venv
+search_cache.json
+session_memory.json
